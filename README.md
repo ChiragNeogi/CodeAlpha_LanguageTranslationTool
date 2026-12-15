@@ -1,12 +1,14 @@
-# Language Translation Tool
+# Neural Language Translation & Speech Studio (`CodeAlpha_LanguageTranslationTool`)
 
-A web-based AI Language Translation Tool built using Python and Streamlit as part of the CodeAlpha Artificial Intelligence Internship.
+A modern multilingual Language Translation and Text-to-Speech web application built with Python and Streamlit for Task 1 of the CodeAlpha Artificial Intelligence Internship.
 
 ## Features
-- Translates text across multiple languages (English, Hindi, Bengali, Spanish, French, German, Japanese, Korean).
-- Built-in one-click copy button for translated text.
-- Text-to-Speech (TTS) audio playback for the translated output.
+- **16 Supported Languages:** Instant translation across English, Bengali, Hindi, Spanish, French, German, Japanese, Korean, Arabic, and more.
+- **Dual-Engine Resilience:** Uses MyMemory Neural Translation API with automatic Google Translate fallback.
+- **Interactive Studio UI:** Includes a one-click language swap button (`⇄`), quick sample phrases, live word/character counters, and session translation history.
+- **Copy & Speech Synthesis:** Built-in one-click copy button alongside `gTTS` audio playback and downloadable MP3 output.
 
 ## How to Run
-1. Install dependencies: `pip install -r requirements.txt`
-2. Run the app: `streamlit run app.py`
+```bash
+pip install -r requirements.txt
+streamlit run app.py
